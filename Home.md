@@ -41,3 +41,5 @@ $> influx
 `iocage set boot=on homeassistant`
 
 `iocage pkg homeassistant install python36 py36-sqlite3 py36-pip nmap py36-setuptools bash vim`
+
+`iocage exec hass pip-3.6 install homeassistant`
